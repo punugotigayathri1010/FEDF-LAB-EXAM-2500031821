@@ -5,14 +5,16 @@ import AddDepartment from './AddDepartment'
 import ViewDepartments from './ViewDepartments'
 import ApiDemo from './ApiDemo'
 import PageNotFound from './PageNotFound'
-
+import './style.css'
 export default function ReactNavBar() {
   return (
     <div>
+      <nav className='tag'>
         <Link to='/'>Home</Link>
         <Link to='/adddepartment'>AddDepartment</Link>
         <Link to='/viewdepartments'>ViewDepartments</Link>
         <Link to='/apidemo'>ApiDemo</Link>
+        </nav>
         <Routes>
             <Route path='/' element={<Home/>}/>
             <Route path='/adddepartment' element={<AddDepartment/>}/>

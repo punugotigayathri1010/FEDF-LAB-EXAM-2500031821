@@ -11,7 +11,7 @@ function App() {
 
   return (
     <div>
-<h2>Lab Exam</h2>
+<h2 style={{textAlign:'center', color:'brown'}}>Lab Exam</h2>
 <BrowserRouter>
 <ReactNavBar/>
 </BrowserRouter>

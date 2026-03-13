@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-
+import './style.css'
 export default function AddDepartment() {
 
  const [dpt,setDpt]=useState({
@@ -49,44 +49,14 @@ export default function AddDepartment() {
 
 <label>Department Name</label>
 <input type='text' name='DptName' value={dpt.DptName} onChange={handleChange} required/><br/>
-
-
 <label>Department ID</label>
-<input
-type='number'
-name='DptId'
-value={dpt.DptId}
-onChange={handleChange}
-required
-/><br/>
-
+<input type='number' name='DptId' value={dpt.DptId} onChange={handleChange} required/><br/>
 <label>Email</label>
-<input
-type='email'
-name='email'
-value={dpt.email}
-onChange={handleChange}
-required
-/><br/>
-
+<input type='email' name='email' value={dpt.email} onChange={handleChange} required/><br/>
 <label>Contact No</label>
-<input 
-type='tel'
-name='contactNo'
-value={dpt.contactNo}
-onChange={handleChange}
-required
-/><br/>
-
+<input type='tel' name='contactNo' value={dpt.contactNo} onChange={handleChange} required/><br/>
 <label>Location</label>
-<input type='text'
-name='location'
-value={dpt.location}
-onChange={handleChange}
-required
-/><br/>
-
-
+<input type='text' name='location' value={dpt.location} onChange={handleChange} required/><br/>
 <button type='submit'>Add Department</button>
 
         </form>

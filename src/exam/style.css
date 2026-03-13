@@ -1,0 +1,50 @@
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f9;
+}
+.tag{
+    background-color:#c05965;
+    padding:15px;
+    text-align:center;
+}
+
+.tag a{
+    color:white;
+    margin:0 15px;
+    font-size:16px;
+    font-weight:500;
+    text-decoration: none;
+}
+
+.tag a:hover{
+    color:#7254af;
+}
+.home{
+    text-align:center;
+    padding:50px;
+    font-size:28px;
+    font-weight:bold;
+    color:#2c3e50;
+}
+.form-container{
+    width:350px;
+    margin:40px auto;
+    padding:25px;
+    border-radius:8px;
+    background-color:#ffffff;
+    box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    align-items: center;
+}
+
+
+

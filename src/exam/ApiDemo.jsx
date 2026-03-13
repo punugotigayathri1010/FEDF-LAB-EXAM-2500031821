@@ -23,7 +23,7 @@ export default function ApiDemo() {
  }, []);
   return (
     <div>
-         <h2><u>Axios Demo</u></h2>
+         <h2><u>API Demo</u></h2>
         {
             error?<b>{error}</b>:data.length==0?<b>Loading...</b>:
             <table border={1}>
